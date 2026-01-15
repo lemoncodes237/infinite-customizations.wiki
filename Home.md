@@ -18,3 +18,5 @@ When you get an ingredient, it will tell you the stats the ingredient would add 
 The second part of the type is the gear type, which tells you what gear the ingredient can be used on. Armor ingredients can be used on any of the four types of armor.
 
 Some ingredients will add **Major IDs**, which give a certain power to the customized item. Try to mix and match them to fit your build!
+
+You can see the customization process in this video: [Link](https://www.youtube.com/watch?v=aATe8x3wPLg)
