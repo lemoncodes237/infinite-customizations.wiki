@@ -9,6 +9,8 @@ Place down this table. You may break it with a pickaxe.
 
 To customize your gear, put your sword/armor/pickaxe in the center pedestal first. Then, add up to four ingredients to the four plates surrounding the pedestal by right-clicking. Then, crouch and left-click on the center pedestal to finish customizing!
 
+Vanilla items become ingredients when they are dropped (since a lot of them are mob drops) or crafted. Therefore, if you give yourself ingredients with `/give`, drop it on the ground to turn them into an ingredient.
+
 When you get an ingredient, it will tell you the stats the ingredient would add to your gear as well as the type of ingredient it is. The first part of the type is the gem type, which tells you which plates the ingredient can be used on.
 - Emerald, Diamond, Netherite, and Gold ingredients can only be used on their respective plates.
 - Overworld ingredients can be used on the Emerald or Diamond plates.
