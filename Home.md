@@ -2,9 +2,12 @@ A more detailed guide will be written prior to release.
 
 Basic Guide:
 Create a magic table with four cobblestone (C) and two iron ingots (I) as in the formation below:
-I_I
+
+I I
+
 CCC
-_C_
+
+ C 
 
 Place down this table. You may break it with a pickaxe.
 
