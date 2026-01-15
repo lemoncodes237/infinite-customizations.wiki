@@ -2,7 +2,7 @@ A more detailed guide will be written prior to release.
 
 Basic Guide:
 Create a magic table with four cobblestone and two iron ingots as in the formation below:
-![Iron ingot on top left and top right, cobblestone on center row and on the bottom center.](https://imgur.com/a/r0jc01u)
+![Iron ingot on top left and top right, cobblestone on center row and on the bottom center.](https://i.imgur.com/rB5F9dh.png)
 
 
 Place down this table. You may break it with a pickaxe.
